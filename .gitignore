@@ -1,0 +1,13 @@
+client
+vpn
+
+*.o
+*.obj
+
+__pycache__/
+*.py[cod]
+
+.vscode/
+
+.DS_Store
+Thumbs.db
